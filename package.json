@@ -1,0 +1,13 @@
+{
+  "name": "n8n-local-run",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Local n8n setup for personal automations",
+  "scripts": {
+    "start": "powershell -ExecutionPolicy Bypass -File ./start.ps1",
+    "n8n": "n8n start"
+  },
+  "dependencies": {
+    "n8n": "^2.50.7"
+  }
+}
